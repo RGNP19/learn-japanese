@@ -1,0 +1,12 @@
+.name {
+    width: 120px;
+    height: 30px;
+    background-color: rgb(71, 232, 232);
+    border-radius: 50%;
+}
+
+.start {
+    width: 10cm;
+    height: 9cm;
+    background-color: rgb(255, 81, 81);
+}
